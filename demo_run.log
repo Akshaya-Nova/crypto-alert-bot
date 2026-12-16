@@ -1,0 +1,13 @@
+2026-12-17 03:33:38,295 | INFO | Watching bitcoin every 10 seconds (press Ctrl+C to stop)
+2026-12-17 03:33:38,808 | INFO | bitcoin price: 43953.00 USD
+2026-12-17 03:33:38,813 | WARNING | ALERT: price 43,953.00 is at or above 1,000.00
+2026-12-17 03:33:49,237 | INFO | bitcoin price: 43974.00 USD (+0.05% since last check)
+2026-12-17 03:33:49,245 | WARNING | ALERT: price 43,974.00 is at or above 1,000.00
+2026-12-17 03:33:59,440 | INFO | bitcoin price: 43974.00 USD (+0.00% since last check)
+2026-12-17 03:33:59,468 | WARNING | ALERT: price 43,974.00 is at or above 1,000.00
+2026-12-17 03:34:09,650 | INFO | bitcoin price: 43974.00 USD (+0.00% since last check)
+2026-12-17 03:34:09,655 | WARNING | ALERT: price 43,974.00 is at or above 1,000.00
+2026-12-17 03:34:19,854 | INFO | bitcoin price: 43974.00 USD (+0.00% since last check)
+2026-12-17 03:34:19,857 | WARNING | ALERT: price 43,974.00 is at or above 1,000.00
+2026-12-17 03:34:30,038 | INFO | bitcoin price: 43974.00 USD (+0.00% since last check)
+2026-12-17 03:34:30,043 | WARNING | ALERT: price 43,974.00 is at or above 1,000.00
